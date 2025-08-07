@@ -23,7 +23,7 @@
 ### Clubs UHV P2P PhysicsIntro
 	•	We were introduced to the Causmic Club, a student-driven club that manages programs and events with great teamwork and enthusiasm.
 	•	Priya Darshni Ma’am continued with her second lecture on Universal Human Values, going deeper into self-reflection and values.
-	•	Then we had our first P2P (Peer to Peer) session where our seniors shared useful tips, college insights, and support.
+	•	Then we had our first P2P  session where our seniors teach about the coding from very basic and tells us how it is important.
 	•	Finally, we had our first Physics lecture by Prof. Jaspreet Singh, who introduced the subject very clearly and made the topic engaging.
 
 ⸻
